@@ -1,0 +1,29 @@
+{
+  "id": "lab-intent-001",
+  "governance": {
+    "owner": "training",
+    "source": "examples"
+  },
+  "devices": {
+    "r1": {
+      "device_id": "r1",
+      "interfaces": [
+        {
+          "name": "eth0",
+          "admin_up": true,
+          "speed_mbps": 1000
+        }
+      ]
+    },
+    "r2": {
+      "device_id": "r2",
+      "interfaces": [
+        {
+          "name": "eth0",
+          "admin_up": true,
+          "speed_mbps": 1000
+        }
+      ]
+    }
+  }
+}

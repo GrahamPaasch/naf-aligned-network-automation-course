@@ -1,0 +1,14 @@
+# Minimal dependencies for the starter scaffold.
+# Pin versions in your environment if you want reproducibility.
+
+fastapi
+uvicorn[standard]
+pydantic
+PyYAML
+typer
+rich
+sqlalchemy
+aiosqlite
+jinja2
+pytest
+requests

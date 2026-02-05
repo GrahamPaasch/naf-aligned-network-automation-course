@@ -1,0 +1,7 @@
+devices:
+  - device_id: r1
+    platform: fixture
+    address: fixture://r1
+  - device_id: r2
+    platform: fixture
+    address: fixture://r2

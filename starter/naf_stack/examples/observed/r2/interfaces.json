@@ -1,0 +1,10 @@
+{
+  "interfaces": [
+    {
+      "name": "eth0",
+      "admin_up": true,
+      "oper_up": true,
+      "speed_mbps": 1000
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Minimal intended state used by Labs 2/5 drift detection.
+# In the full course, this comes from the Intent API/store.
+
+devices:
+  r1:
+    interfaces:
+      - name: eth0
+        admin_up: true
+        oper_up: true
+        speed_mbps: 1000
+  r2:
+    interfaces:
+      - name: eth0
+        admin_up: true
+        oper_up: true
+        speed_mbps: 1000

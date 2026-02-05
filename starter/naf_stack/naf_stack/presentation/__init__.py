@@ -1,0 +1,1 @@
+"""NAF block: presentation."""
